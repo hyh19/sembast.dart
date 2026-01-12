@@ -209,7 +209,7 @@ class User {
 
   factory User.fromJson(Map<String, dynamic> json) => User(
     id: json['id'] as int,
-    name: json['name'] as int,
+    name: json['name'] as String,
     email: json['email'] as String,
     age: json['age'] as int,
   );
